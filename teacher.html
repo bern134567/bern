@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container teacher-container">
+    <h2>Teacher Dashboard</h2>
+
+    <!-- AUTO-GENERATED CLASS FILTER -->
+    <div class="summary-box">
+      <p><strong>Available Submitted Classes:</strong></p>
+
+      <label for="classFilter"><strong>Select Class:</strong></label>
+      <select id="classFilter">
+        <option value="all">All Classes</option>
+      </select>
+    </div>
+
+    <!-- RESULT SUMMARY -->
+    <div class="summary-box">
+      <p><strong>Most Common Intelligence:</strong> <span id="topIntelligence">Loading...</span></p>
+      <p><strong>Suggested Teaching Strategy:</strong> <span id="topStrategy">Loading...</span></p>
+
+      <!-- TEACHING STRATEGY STEPS -->
+      <div id="strategyStepsBox" style="margin-top: 15px;">
+        <p><strong>What the Teacher Should Do:</strong></p>
+        <ul id="strategySteps">
+          <li>Loading...</li>
+        </ul>
+      </div>
+
+      <!-- BACK TO HOME BUTTON -->
+      <button id="backToHomeBtn" type="button" style="margin-top: 15px;">
+        Back to Home
+      </button>
+    </div>
+
+    <!-- CHART -->
+    <div class="chart-box">
+      <canvas id="intelligenceChart"></canvas>
+    </div>
+
+    <!-- STUDENT RESULTS TABLE -->
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Grade Level</th>
+            <th>Section</th>
+            <th>Dominant Intelligence</th>
+            <th>Linguistic</th>
+            <th>Logical</th>
+            <th>Visual</th>
+            <th>Kinesthetic</th>
+            <th>Musical</th>
+            <th>Interpersonal</th>
+            <th>Intrapersonal</th>
+            <th>Naturalistic</th>
+          </tr>
+        </thead>
+        <tbody id="teacherTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- LIBRARIES -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- PROJECT SCRIPTS -->
+  <script src="js/supabase.js"></script>
+  <script src="js/teacher.js"></script>
+</body>
+</html>

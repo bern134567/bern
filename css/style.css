@@ -1,0 +1,182 @@
+/* GENERAL RESET */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 600px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* HEADINGS */
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* INPUT FIELDS */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* STATUS MESSAGE */
+#status {
+  margin-top: 10px;
+  text-align: center;
+  color: red;
+}
+
+/* QUESTION BLOCK */
+.question-block {
+  margin-bottom: 15px;
+}
+
+/* SUCCESS BOX AFTER SUBMIT */
+.success-box {
+  text-align: center;
+  padding: 20px;
+  background: #e6f4ea;
+  border: 1px solid #b7dfc8;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.success-box p {
+  color: #2e7d32;
+  font-size: 16px;
+}
+
+.success-box button {
+  margin-top: 15px;
+  width: 60%;
+  background-color: #28a745;
+}
+
+.success-box button:hover {
+  background-color: #1e7e34;
+}
+
+/* RESULT BOX (FOR TEACHER ONLY) */
+.result-box {
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.result-box ul {
+  padding-left: 20px;
+}
+
+.result-box li {
+  margin-bottom: 5px;
+}
+
+/* TABLE (FOR TEACHER DASHBOARD FUTURE USE) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #007bff;
+  color: white;
+}
+
+/* LINKS */
+a {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #007bff;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.teacher-container {
+  max-width: 1100px;
+}
+
+.summary-box {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.chart-box {
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+table th,
+table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #007bff;
+  color: white;
+}
+.summary-box label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+#sectionFilter {
+  max-width: 200px;
+}

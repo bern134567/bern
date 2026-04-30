@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2 id="loginTitle">Login</h2>
+
+    <form id="loginForm">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email" required />
+
+      <!-- STUDENT ONLY -->
+      <div id="studentFields">
+        <select id="gradeLevel">
+          <option value="">Select Grade Level</option>
+          <option value="Grade 7">Grade 7</option>
+          <option value="Grade 8">Grade 8</option>
+          <option value="Grade 9">Grade 9</option>
+          <option value="Grade 10">Grade 10</option>
+        </select>
+
+        <input type="text" id="section" placeholder="Enter Section, example: A" />
+      </div>
+
+      <!-- TEACHER ONLY -->
+      <div id="teacherFields" style="display: none;">
+        <p><strong>Select classes you handle:</strong></p>
+        <div id="teacherClassList">Loading submitted classes...</div>
+      </div>
+
+      <button type="submit">Continue</button>
+    </form>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
